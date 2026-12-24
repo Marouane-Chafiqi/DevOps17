@@ -14,11 +14,6 @@ kubectl scale deployment product-service -n microservices-lab --replicas=4
 
 ## Captures d'écran d'exécution
 
-### 1. Appels inter-services live (`/orders`) et sonde `/actuator/health`
-![Appels inter-services live (`/orders`) et sonde `/actuator/health`](screenshots/01-microservices-live-et-probes.png)
-
-### 2. Validation des 8 manifests Kubernetes dans `microservices-lab`
-![Validation des 8 manifests Kubernetes dans `microservices-lab`](screenshots/02-kubectl-dry-run-8-manifests.png)
-
-### 3. Deployment avec `livenessProbe`, `readinessProbe`, `resources` et `NodePort`
-![Deployment avec `livenessProbe`, `readinessProbe`, `resources` et `NodePort`](screenshots/03-probes-resources-et-gateway-nodeport.png)
+<img width="1920" height="1020" alt="03-probes-resources-et-gateway-nodeport" src="https://github.com/user-attachments/assets/7e018911-ef62-4bd9-9120-e3079921ac23" />
+<img width="1920" height="1020" alt="02-kubectl-dry-run-8-manifests" src="https://github.com/user-attachments/assets/c0e9b4cc-b07c-40bb-a04d-6ff276e63126" />
+<img width="1280" height="800" alt="01-microservices-live-et-probes" src="https://github.com/user-attachments/assets/5d701363-da55-438a-a14a-d2e4b8be535b" />
