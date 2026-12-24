@@ -1,6 +1,5 @@
 # Lab 17 Git : Déploiement d'une Architecture Microservices sur Kubernetes
 
-Dépôt : `https://github.com/lahsainiyassine/lab17-git`
 
 Architecture Kubernetes complète dans le namespace `microservices-lab` : `user-service` (`:8081`), `product-service` (`:8082`), `order-service` (`:8083`) avec Services `ClusterIP`, `NodePort` (`30081`), sondes `/actuator/health` (`livenessProbe`, `readinessProbe`) et limites CPU/mémoire.
 
